@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <AssemblyName>xivfdonline</AssemblyName>
+    <RootNamespace>XivFdOnline</RootNamespace>
+    <Author>kuchris</Author>
+    <Name>XIV FD Online</Name>
+    <Punchline>See which friends are online and get notified when they log in or out.</Punchline>
+    <Description>Lists the friends that are online right now, using the game's own friend list.
+Notifies you when a friend comes online or goes offline.
+Your friends do not need to install anything.</Description>
+    <Tags>friend;online;notification</Tags>
+  </PropertyGroup>
+</Project>
